@@ -15,7 +15,7 @@ import cabelo3 from "@/assets/lp-cabelo3.png.asset.json";
 import cabelo1b from "@/assets/lp-cabelo1b.png.asset.json";
 import galeria1 from "@/assets/galeria-1.jpg.asset.json";
 import galeria2 from "@/assets/galeria-2.jpg.asset.json";
-import espaco from "@/assets/espaco-1.png.asset.json";
+import clienteHero from "@/assets/galeria-4.jpg.asset.json";
 import { CtaButton, LinkSeta } from "../CtaButton";
 import { WhatsappIcon } from "../WhatsappIcon";
 import { ENDERECO, GOOGLE_PERFIL, INSTAGRAM_URL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
@@ -92,7 +92,7 @@ export function Hero() {
         </div>
         <div className="relative mx-auto w-full max-w-md pb-12 pl-12">
           <img src={heroAsset.url} alt="Salão Marlu" width={900} height={1100} className="aspect-[4/5] w-full object-cover" />
-          <img src={espaco.url} alt="Estações de atendimento do Salão Marlu" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
+          <img src={clienteHero.url} alt="Cliente do Salão Marlu" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
         </div>
       </div>
     </section>
@@ -108,18 +108,16 @@ export function Produtos() {
         <img src={bannerM.url} alt="Produtos Pure Orgânico" className="absolute inset-0 h-full w-full object-cover object-bottom md:object-center" />
       </picture>
       <div className="absolute inset-0 hidden bg-gradient-to-r from-banner to-50% md:block" />
-      <div className="relative mx-auto flex min-h-[640px] max-w-6xl px-6 py-20 md:min-h-[520px] md:items-center">
+      <div className="relative mx-auto flex min-h-[720px] max-w-6xl px-6 py-20 md:min-h-[520px] md:items-center">
         <div className="max-w-sm md:max-w-md">
           <img src={pureLogo.url} alt="Pure Orgânico" width={480} height={178} className="h-16 w-auto md:h-20" />
           <h2 className="mt-8 text-3xl leading-snug md:text-4xl">
             Seu cabelo merece um cuidado que <strong className="font-bold">transforma.</strong>
           </h2>
           <p className="mt-5 text-base text-foreground md:text-lg">Linha Vegana Exclusiva</p>
+          <CtaButton href={LOJA_URL} icon={false} className="absolute bottom-6 left-6 w-[calc(100%-3rem)] max-w-64 md:static md:mt-8 md:w-full">Conheça a loja</CtaButton>
         </div>
       </div>
-      </div>
-      <div className="mx-auto flex max-w-6xl justify-center px-6 py-8">
-        <CtaButton href={LOJA_URL} icon={false} className="w-full max-w-64">Conheça a loja</CtaButton>
       </div>
     </section>
   );
