@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X, MapPin, Clock } from "lucide-react";
 import logo from "@/assets/logo-preta.png";
-import heroAsset from "@/assets/hero-salao.png.asset.json";
+import heroAsset from "@/assets/espaco-1.png.asset.json";
 import sobreA from "@/assets/sobre-salao.png.asset.json";
 import bannerD from "@/assets/banner-produto-desktop.jpg.asset.json";
 import bannerM from "@/assets/banner-produto-mobile.jpg.asset.json";
@@ -15,7 +15,6 @@ import cabelo3 from "@/assets/lp-cabelo3.png.asset.json";
 import cabelo1b from "@/assets/lp-cabelo1b.png.asset.json";
 import galeria1 from "@/assets/galeria-1.jpg.asset.json";
 import galeria2 from "@/assets/galeria-2.jpg.asset.json";
-import clienteHero from "@/assets/galeria-4.jpg.asset.json";
 import { CtaButton, LinkSeta } from "../CtaButton";
 import { WhatsappIcon } from "../WhatsappIcon";
 import { ENDERECO, GOOGLE_PERFIL, INSTAGRAM_URL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
@@ -92,7 +91,7 @@ export function Hero() {
         </div>
         <div className="relative mx-auto w-full max-w-md pb-12 pl-12">
           <img src={heroAsset.url} alt="Salão Marlu" width={900} height={1100} className="aspect-[4/5] w-full object-cover" />
-          <img src={clienteHero.url} alt="Cliente do Salão Marlu" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
+          <img src={cabelo1.url} alt="Cliente do Salão Marlu" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
         </div>
       </div>
     </section>
