@@ -15,10 +15,10 @@ import cabelo3 from "@/assets/lp-cabelo3.png.asset.json";
 import cabelo1b from "@/assets/lp-cabelo1b.png.asset.json";
 import galeria1 from "@/assets/galeria-1.jpg.asset.json";
 import galeria2 from "@/assets/galeria-2.jpg.asset.json";
-import galeria4 from "@/assets/galeria-4.jpg.asset.json";
+import espaco from "@/assets/espaco-1.png.asset.json";
 import { CtaButton, LinkSeta } from "../CtaButton";
 import { WhatsappIcon } from "../WhatsappIcon";
-import { ENDERECO, GOOGLE_PERFIL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
+import { ENDERECO, GOOGLE_PERFIL, INSTAGRAM_URL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
 
 const menu = [
   { label: "Início", href: "#inicio" },
@@ -92,7 +92,7 @@ export function Hero() {
         </div>
         <div className="relative mx-auto w-full max-w-md pb-12 pl-12">
           <img src={heroAsset.url} alt="Salão Marlu" width={900} height={1100} className="aspect-[4/5] w-full object-cover" />
-          <img src={galeria4.url} alt="Cliente do Salão Marlu" loading="lazy" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
+          <img src={espaco.url} alt="Estações de atendimento do Salão Marlu" className="absolute bottom-0 left-0 aspect-[3/4] w-2/5 border-4 border-background object-cover" />
         </div>
       </div>
     </section>
@@ -101,7 +101,8 @@ export function Hero() {
 
 export function Produtos() {
   return (
-    <section id="produtos" className="relative scroll-mt-16 overflow-hidden">
+    <section id="produtos" className="scroll-mt-16 bg-background">
+      <div className="relative overflow-hidden">
       <picture>
         <source media="(min-width: 768px)" srcSet={bannerD.url} />
         <img src={bannerM.url} alt="Produtos Pure Orgânico" className="absolute inset-0 h-full w-full object-cover object-bottom md:object-center" />
@@ -113,10 +114,12 @@ export function Produtos() {
           <h2 className="mt-8 text-3xl leading-snug md:text-4xl">
             Seu cabelo merece um cuidado que <strong className="font-bold">transforma.</strong>
           </h2>
-          <div className="mt-8">
-            <LinkSeta href={LOJA_URL}>Conheça a loja</LinkSeta>
-          </div>
+          <p className="mt-5 text-base text-foreground md:text-lg">Linha Vegana Exclusiva</p>
         </div>
+      </div>
+      </div>
+      <div className="mx-auto flex max-w-6xl justify-center px-6 py-8">
+        <CtaButton href={LOJA_URL} icon={false} className="w-full max-w-64">Conheça a loja</CtaButton>
       </div>
     </section>
   );
@@ -174,7 +177,7 @@ export function Galeria() {
           ))}
         </div>
         <div className="mt-8">
-          <LinkSeta href={GOOGLE_PERFIL}>Ver galeria</LinkSeta>
+          <LinkSeta href={INSTAGRAM_URL}>Ver galeria</LinkSeta>
         </div>
       </div>
     </section>
