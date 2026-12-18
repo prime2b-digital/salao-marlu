@@ -17,7 +17,7 @@ import galeria1 from "@/assets/galeria-1.jpg.asset.json";
 import galeria2 from "@/assets/galeria-2.jpg.asset.json";
 import { CtaButton, LinkSeta } from "../CtaButton";
 import { WhatsappIcon } from "../WhatsappIcon";
-import { ENDERECO, GOOGLE_PERFIL, INSTAGRAM_URL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
+import { ENDERECO, ENDERECO_UNIDADE_2, GOOGLE_PERFIL, GOOGLE_PERFIL_UNIDADE_2, INSTAGRAM_URL, LOJA_URL, TELEFONE, WHATSAPP_URL } from "@/lib/contato";
 
 const menu = [
   { label: "Início", href: "#inicio" },
@@ -206,7 +206,7 @@ export function Unidades() {
     <section id="unidades" className="scroll-mt-16 bg-background py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
         <iframe
-          title="Mapa Salão Marlu"
+          title="Mapa Salão Marlu — Unidade 1"
           src={`https://www.google.com/maps?q=${encodeURIComponent(ENDERECO)}&output=embed`}
           className="h-80 w-full border border-border"
           loading="lazy"
@@ -215,7 +215,8 @@ export function Unidades() {
           <h2 className="text-3xl md:text-4xl">
             Venha nos <strong className="font-bold">visitar</strong>
           </h2>
-          <ul className="mt-8 space-y-6 text-sm">
+          <h3 className="mt-8 text-xl font-semibold">Unidade 1 — Damha</h3>
+          <ul className="mt-6 space-y-6 text-sm">
             <li className="flex gap-4">
               <MapPin className="h-5 w-5 shrink-0 text-muted-foreground" strokeWidth={1.3} />
               <div>
@@ -244,6 +245,27 @@ export function Unidades() {
           <CtaButton className="mt-9">Agendar horário</CtaButton>
         </div>
       </div>
+      <div className="mx-auto mt-16 grid max-w-6xl items-center gap-12 border-t border-border px-6 pt-16 md:grid-cols-2">
+        <iframe
+          title="Mapa Salão Marlu — Unidade 2"
+          src={`https://www.google.com/maps?q=${encodeURIComponent(ENDERECO_UNIDADE_2)}&output=embed`}
+          className="h-80 w-full border border-border"
+          loading="lazy"
+        />
+        <div>
+          <h3 className="text-xl font-semibold">Unidade 2 — Jardim do Bosque</h3>
+          <div className="mt-6 flex gap-4 text-sm">
+            <MapPin className="h-5 w-5 shrink-0 text-muted-foreground" strokeWidth={1.3} />
+            <div>
+              <p className="font-semibold">Salão de Beleza Marlu</p>
+              <p className="mt-2 text-muted-foreground">{ENDERECO_UNIDADE_2}</p>
+              <a href={GOOGLE_PERFIL_UNIDADE_2} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block underline">
+                Abrir no Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }
@@ -267,7 +289,12 @@ export function Rodape() {
         <div>
           <h3 className="eyebrow font-semibold">Endereço</h3>
           <a href={GOOGLE_PERFIL} target="_blank" rel="noopener noreferrer" className="mt-4 block text-sm text-muted-foreground hover:text-foreground">
+            <span className="block font-semibold">Unidade 1 — Damha</span>
             {ENDERECO}
+          </a>
+          <a href={GOOGLE_PERFIL_UNIDADE_2} target="_blank" rel="noopener noreferrer" className="mt-4 block text-sm text-muted-foreground hover:text-foreground">
+            <span className="block font-semibold">Unidade 2 — Jardim do Bosque</span>
+            {ENDERECO_UNIDADE_2}
           </a>
         </div>
         <div>
